@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="16_struct_library/16_struct_library.vcxproj" Id="f49da415-3f45-4ce8-990c-7e56178906d6" />
+</Solution>

@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c\u002B\u002B\\16_struct_library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|solutionrelative:16_struct_library\\library_book.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|solutionrelative:16_struct_library\\library_book.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\16_struct_library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F49DA415-3F45-4CE8-990C-7E56178906D6}|16_struct_library\\16_struct_library.vcxproj|solutionrelative:16_struct_library\\16_struct_library.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "16_struct_library.cpp",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\16_struct_library.cpp",
+              "RelativeDocumentMoniker": "16_struct_library\\16_struct_library.cpp",
+              "ToolTip": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\16_struct_library.cpp",
+              "RelativeToolTip": "16_struct_library\\16_struct_library.cpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-31T09:05:33.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "library_book.cpp",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.cpp",
+              "RelativeDocumentMoniker": "16_struct_library\\library_book.cpp",
+              "ToolTip": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.cpp",
+              "RelativeToolTip": "16_struct_library\\library_book.cpp",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAiwOEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-31T09:18:29.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "library_book.h",
+              "DocumentMoniker": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.h",
+              "RelativeDocumentMoniker": "16_struct_library\\library_book.h",
+              "ToolTip": "D:\\c\u002B\u002B\\16_struct_library\\16_struct_library\\library_book.h",
+              "RelativeToolTip": "16_struct_library\\library_book.h",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-31T09:06:20.984Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

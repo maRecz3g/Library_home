@@ -1,0 +1,3 @@
+﻿  library_book.cpp
+D:\c++\16_struct_library\16_struct_library\library_book.cpp(44,11): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  16_struct_library.vcxproj -> D:\c++\16_struct_library\x64\Debug\16_struct_library.exe
